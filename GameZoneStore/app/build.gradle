@@ -31,11 +31,18 @@ android {
     buildFeatures {
         viewBinding true
     }
+
+    packagingOptions {
+        resources {
+            excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE', 'META-INF/NOTICE']
+        }
+    }
 }
 
 dependencies {
-    // AndroidX
+    // AndroidX core
     implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core:1.12.0'
     implementation 'com.google.android.material:material:1.11.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'androidx.recyclerview:recyclerview:1.3.2'
@@ -44,7 +51,7 @@ dependencies {
     implementation 'androidx.multidex:multidex:2.0.1'
     implementation 'androidx.viewpager2:viewpager2:1.0.0'
 
-    // Firebase BoM - version actualizada segun Firebase Console
+    // Firebase BoM - version actualizada
     implementation platform('com.google.firebase:firebase-bom:34.13.0')
     implementation 'com.google.firebase:firebase-auth'
     implementation 'com.google.firebase:firebase-firestore'
@@ -55,24 +62,13 @@ dependencies {
     implementation 'com.github.bumptech.glide:glide:4.16.0'
     annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
 
-    // Retrofit - llamadas HTTP para API de tasa de cambio
+    // Retrofit + Gson - API tasa de cambio
     implementation 'com.squareup.retrofit2:retrofit:2.9.0'
     implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
     implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
-
-    // Gson
     implementation 'com.google.code.gson:gson:2.10.1'
-
-    // PayPal via Braintree (compatible con Gradle moderno)
-    implementation 'com.braintreepayments.api:braintree-core:4.41.0'
-    implementation 'com.braintreepayments.api:paypal:4.41.0'
 
     // CircleImageView
     implementation 'de.hdodenhof:circleimageview:3.1.0'
-
-    // Shimmer loading effect
-    implementation 'com.facebook.shimmer:shimmer:0.5.0'
-
-    // Lottie animations
-    implementation 'com.airbnb.android:lottie:6.3.0'
 }
