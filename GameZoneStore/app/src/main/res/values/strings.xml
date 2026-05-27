@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameZone Store</string>
+    <string name="app_tagline">Tu tienda gamer de confianza</string>
+
+    <!-- Auth -->
+    <string name="login">Iniciar sesión</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="recover_password">Recuperar contraseña</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="phone">Número telefónico</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="dont_have_account">¿No tienes cuenta? Regístrate</string>
+    <string name="send_recovery_email">Enviar correo de recuperación</string>
+    <string name="back_to_login">Volver al inicio de sesión</string>
+    <string name="welcome_back">Bienvenido de nuevo</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="full_name_hint">Nombre completo</string>
+    <string name="phone_hint">Número telefónico</string>
+    <string name="confirm_password_hint">Confirmar contraseña</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate</string>
+    <string name="have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="forgot_password_title">Recuperar contraseña</string>
+    <string name="forgot_password_subtitle">Ingresa tu correo y te enviaremos un enlace para restablecer tu contraseña.</string>
+    <string name="send_reset_email">Enviar correo de recuperación</string>
+    <string name="success_reset_email">Correo enviado. Revisa tu bandeja de entrada.</string>
+    <string name="back">Volver</string>
+
+    <!-- Navigation -->
+    <string name="home">Inicio</string>
+    <string name="catalog">Catálogo</string>
+    <string name="cart">Carrito</string>
+    <string name="profile">Perfil</string>
+    <string name="favorites">Favoritos</string>
+    <string name="search">Buscar</string>
+    <string name="orders">Mis pedidos</string>
+    <string name="settings">Configuración</string>
+
+    <!-- Products -->
+    <string name="products">Productos</string>
+    <string name="featured_products">Productos destacados</string>
+    <string name="add_to_cart">Agregar al carrito</string>
+    <string name="buy_now">Comprar ahora</string>
+    <string name="out_of_stock">Sin stock</string>
+    <string name="in_stock">En stock</string>
+    <string name="description">Descripción</string>
+    <string name="category">Categoría</string>
+    <string name="price">Precio</string>
+    <string name="stock">Stock</string>
+    <string name="add_to_favorites">Agregar a favoritos</string>
+    <string name="remove_from_favorites">Quitar de favoritos</string>
+    <string name="product_name_hint">Nombre del producto</string>
+    <string name="product_price_hint">Precio (USD)</string>
+    <string name="product_description_hint">Descripción del producto</string>
+    <string name="product_stock_hint">Cantidad en stock</string>
+    <string name="product_image_hint">URL de la imagen</string>
+    <string name="select_category">Seleccionar categoría</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Todos</string>
+    <string name="cat_mouse">Mouse</string>
+    <string name="cat_keyboard">Teclados</string>
+    <string name="cat_headset">Audífonos</string>
+    <string name="cat_chair">Sillas Gamer</string>
+    <string name="cat_controller">Controles</string>
+    <string name="cat_giftcard">Gift Cards</string>
+    <string name="cat_accessories">Accesorios</string>
+    <string name="cat_components">Componentes PC</string>
+
+    <!-- Cart -->
+    <string name="your_cart">Tu carrito</string>
+    <string name="cart_empty">Tu carrito está vacío</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax">IVA (19%%)</string>
+    <string name="shipping">Envío</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceder al pago</string>
+    <string name="remove">Eliminar</string>
+    <string name="free_shipping">Envío gratis</string>
+    <string name="items_in_cart">artículos en el carrito</string>
+
+    <!-- Checkout -->
+    <string name="checkout">Pago</string>
+    <string name="pay_with_paypal">Pagar con PayPal</string>
+    <string name="order_summary">Resumen del pedido</string>
+    <string name="shipping_address">Dirección de envío</string>
+    <string name="payment_method">Método de pago</string>
+    <string name="address_hint">Dirección completa</string>
+    <string name="city_hint">Ciudad</string>
+    <string name="zip_hint">Código postal</string>
+
+    <!-- Orders -->
+    <string name="order_history">Historial de compras</string>
+    <string name="order_number">Pedido #</string>
+    <string name="order_date">Fecha</string>
+    <string name="order_status">Estado</string>
+    <string name="order_total">Total</string>
+    <string name="no_orders">No tienes pedidos aún</string>
+    <string name="view_invoice">Ver factura</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_processing">Procesando</string>
+    <string name="status_shipped">Enviado</string>
+    <string name="status_delivered">Entregado</string>
+    <string name="status_cancelled">Cancelado</string>
+
+    <!-- Admin -->
+    <string name="admin_panel">Panel Administrador</string>
+    <string name="manage_products">Gestionar productos</string>
+    <string name="manage_orders">Ver pedidos</string>
+    <string name="manage_users">Administrar usuarios</string>
+    <string name="payment_history">Historial de pagos</string>
+    <string name="add_product">Agregar producto</string>
+    <string name="edit_product">Editar producto</string>
+    <string name="delete_product">Eliminar producto</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="total_sales">Ventas totales</string>
+    <string name="total_orders">Pedidos totales</string>
+    <string name="total_users">Usuarios registrados</string>
+    <string name="total_products">Productos activos</string>
+    <string name="admin_subtitle">Gestiona tu tienda</string>
+
+    <!-- Exchange rate -->
+    <string name="exchange_rate_title">Precio actualizado del dólar</string>
+    <string name="usd_to_cop">USD a COP</string>
+    <string name="price_in_cop">Precio en pesos</string>
+    <string name="loading_rate">Cargando tasa...</string>
+    <string name="rate_label">1 USD =</string>
+    <string name="cop_label">COP</string>
+
+    <!-- Messages -->
+    <string name="loading">Cargando...</string>
+    <string name="error_generic">Ocurrió un error. Intenta de nuevo.</string>
+    <string name="success">Operación exitosa</string>
+    <string name="confirm_delete">¿Estás seguro de eliminar este elemento?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="save">Guardar</string>
+    <string name="update">Actualizar</string>
+    <string name="delete">Eliminar</string>
+    <string name="close">Cerrar</string>
+    <string name="retry">Reintentar</string>
+    <string name="no_results">Sin resultados</string>
+    <string name="search_hint">Buscar productos...</string>
+    <string name="no_favorites">No tienes favoritos aún</string>
+    <string name="no_products">No hay productos disponibles</string>
+    <string name="product_added_cart">Producto agregado al carrito</string>
+    <string name="product_removed_cart">Producto eliminado del carrito</string>
+    <string name="added_to_favorites">Agregado a favoritos</string>
+    <string name="removed_from_favorites">Eliminado de favoritos</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Editar perfil</string>
+    <string name="my_account">Mi cuenta</string>
+    <string name="dark_mode">Modo oscuro</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="app_version">Versión de la app</string>
+    <string name="version_value">1.0.0</string>
+    <string name="member_since">Miembro desde</string>
+
+    <!-- Payment confirmation -->
+    <string name="payment_success">Pago exitoso</string>
+    <string name="payment_failed">Pago fallido</string>
+    <string name="order_confirmed">Pedido confirmado</string>
+    <string name="download_invoice">Descargar factura</string>
+    <string name="continue_shopping">Seguir comprando</string>
+    <string name="order_confirmation_msg">Tu pedido ha sido procesado exitosamente.</string>
+    <string name="invoice_number">Factura #</string>
+    <string name="thank_you">Gracias por tu compra</string>
+
+    <!-- Validation -->
+    <string name="error_empty_field">Este campo es obligatorio</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_passwords_dont_match">Las contraseñas no coinciden</string>
+    <string name="error_invalid_phone">Número de teléfono inválido</string>
+    <string name="error_no_internet">Sin conexión a internet</string>
+</resources>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondos principales -->
+    <color name="colorBackground">#0A0A0F</color>
+    <color name="colorSurface">#12121A</color>
+    <color name="colorCard">#1A1A26</color>
+    <color name="colorCardElevated">#22223A</color>
+
+    <!-- Alias usados en layouts -->
+    <color name="background_dark">#0A0A0F</color>
+    <color name="surface_dark">#12121A</color>
+    <color name="card_dark">#1A1A26</color>
+    <color name="card_elevated">#22223A</color>
+
+    <!-- Acento principal - morado neon -->
+    <color name="colorPrimary">#7C3AED</color>
+    <color name="colorPrimaryDark">#5B21B6</color>
+    <color name="colorPrimaryLight">#A78BFA</color>
+    <color name="accent_purple">#7C3AED</color>
+    <color name="neon_purple">#A78BFA</color>
+
+    <!-- Acento secundario - azul neon -->
+    <color name="colorAccent">#06B6D4</color>
+    <color name="colorAccentDark">#0891B2</color>
+    <color name="neon_blue">#06B6D4</color>
+
+    <!-- Textos -->
+    <color name="colorTextPrimary">#F1F5F9</color>
+    <color name="colorTextSecondary">#94A3B8</color>
+    <color name="colorTextHint">#475569</color>
+    <color name="colorTextDisabled">#334155</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#475569</color>
+    <color name="text_disabled">#334155</color>
+
+    <!-- Estados -->
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorWarning">#F59E0B</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorInfo">#3B82F6</color>
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+    <color name="info">#3B82F6</color>
+
+    <!-- Bordes y divisores -->
+    <color name="colorBorder">#1E293B</color>
+    <color name="colorDivider">#1E293B</color>
+    <color name="divider">#1E293B</color>
+    <color name="border">#1E293B</color>
+
+    <!-- Overlay y ripple -->
+    <color name="colorOverlay">#80000000</color>
+    <color name="colorRipple">#337C3AED</color>
+
+    <!-- Barra de estado -->
+    <color name="colorStatusBar">#0A0A0F</color>
+
+    <!-- Precio y descuento -->
+    <color name="colorPrice">#A78BFA</color>
+    <color name="colorDiscount">#EF4444</color>
+    <color name="colorOriginalPrice">#64748B</color>
+
+    <!-- Estrellas rating -->
+    <color name="colorStar">#F59E0B</color>
+
+    <!-- Gradiente -->
+    <color name="colorGradientStart">#7C3AED</color>
+    <color name="colorGradientEnd">#06B6D4</color>
+
+    <!-- Basicos -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Nav item colors -->
+    <color name="nav_item_inactive">#475569</color>
+    <color name="nav_item_active">#7C3AED</color>
+</resources>

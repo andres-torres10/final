@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#1A1A26"
+        android:pathData="M60,10 A50,50 0 1,1 59.99,10 Z"/>
+    <!-- Letra G estilizada -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M60,30 C44.5,30 32,42.5 32,58 C32,73.5 44.5,86 60,86 C75.5,86 88,73.5 88,58 L88,56 L62,56 L62,64 L78,64 C75.5,72 68.5,78 60,78 C49,78 40,69 40,58 C40,47 49,38 60,38 C65.5,38 70.5,40.2 74,44 L80,38 C75,33 68,30 60,30 Z"/>
+    <!-- Punto neon -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M82,34 A6,6 0 1,1 81.99,34 Z"/>
+</vector>
