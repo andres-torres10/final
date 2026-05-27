@@ -63,8 +63,9 @@ dependencies {
     // Gson
     implementation 'com.google.code.gson:gson:2.10.1'
 
-    // PayPal
-    implementation 'com.paypal.sdk:paypal-android-sdk:2.16.0'
+    // PayPal via Braintree (compatible con Gradle moderno)
+    implementation 'com.braintreepayments.api:braintree-core:4.41.0'
+    implementation 'com.braintreepayments.api:paypal:4.41.0'
 
     // CircleImageView
     implementation 'de.hdodenhof:circleimageview:3.1.0'

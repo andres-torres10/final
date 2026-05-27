@@ -51,13 +51,17 @@
         <activity android:name=".activities.admin.ManageUsersActivity" android:exported="false"/>
         <activity android:name=".activities.admin.PaymentHistoryActivity" android:exported="false"/>
 
-        <!-- PayPal -->
-        <service android:name="com.paypal.android.sdk.payments.PayPalService"
-            android:exported="false"/>
-        <activity android:name="com.paypal.android.sdk.payments.PaymentActivity"/>
-        <activity android:name="com.paypal.android.sdk.payments.LoginActivity"/>
-        <activity android:name="com.paypal.android.sdk.payments.PaymentMethodActivity"/>
-        <activity android:name="com.paypal.android.sdk.payments.PaymentConfirmActivity"/>
+        <!-- PayPal via Braintree -->
+        <activity android:name="com.braintreepayments.api.BraintreeBrowserSwitchActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="${applicationId}.braintree"/>
+            </intent-filter>
+        </activity>
 
     </application>
 
